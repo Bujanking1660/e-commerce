@@ -7,6 +7,10 @@ from sqlmodel import SQLModel
 from app.core.config import settings
 from app.modules.users import models as _users  # noqa: F401
 
+from app.modules.users import models as _users  # noqa: F401
+from app.modules.catalog import models as _catalog  # noqa: F401
+from app.modules.inventory import models as _inventory  # noqa: F401
+
 config = context.config
 config.set_main_option("sqlalchemy.url", settings.database_url)
 

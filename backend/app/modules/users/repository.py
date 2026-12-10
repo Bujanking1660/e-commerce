@@ -12,3 +12,6 @@ def create(session: Session, user: User) -> User:
     session.commit()
     session.refresh(user)
     return user
+
+def get_by_id(session: Session, user_id: int) -> User | None:
+    return session.get(User, user_id)
