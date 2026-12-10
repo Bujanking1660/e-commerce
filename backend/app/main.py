@@ -4,7 +4,10 @@ from sqlmodel import Session
 
 from app.db.session import get_session
 
+from app.modules.auth.router import router as auth_router
+
 app = FastAPI(title="Ecommerce API")
+app.include_router(auth_router)
 
 @app.get("/")
 def root() -> dict[str, str]:
